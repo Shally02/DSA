@@ -1,13 +1,13 @@
 {
-  "totalSolved": 22,
-  "currentStreak": 5,
+  "totalSolved": 23,
+  "currentStreak": 1,
   "maxStreak": 6,
-  "lastSyncDate": "2026-11-19",
-  "todayCount": 2,
+  "lastSyncDate": "2026-12-03",
+  "todayCount": 1,
   "difficultyCounts": {
     "easy": 9,
     "medium": 11,
-    "hard": 2,
+    "hard": 3,
     "basic": 0
   },
   "syncedProblems": {
@@ -32,7 +32,8 @@
     "LeetCode_Subarray_Product_Less_Than_K": true,
     "LeetCode_Minimum_Size_Subarray_Sum": true,
     "LeetCode_Fruit_Into_Baskets": true,
-    "LeetCode_Subarrays_with_K_Different_Integers": true
+    "LeetCode_Subarrays_with_K_Different_Integers": true,
+    "LeetCode_Sliding_Window_Maximum": true
   },
   "activityHistory": {
     "2026-08-20": 3,
@@ -46,10 +47,10 @@
     "2026-11-16": 5,
     "2026-11-17": 1,
     "2026-11-18": 1,
-    "2026-11-19": 2
+    "2026-11-19": 2,
+    "2026-12-03": 1
   },
   "todayProblems": [
-    "Fruit Into Baskets",
-    "Subarrays with K Different Integers"
+    "Sliding Window Maximum"
   ]
 }
