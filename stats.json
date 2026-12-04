@@ -1,12 +1,12 @@
 {
-  "totalSolved": 24,
-  "currentStreak": 1,
+  "totalSolved": 25,
+  "currentStreak": 2,
   "maxStreak": 6,
-  "lastSyncDate": "2026-12-03",
-  "todayCount": 2,
+  "lastSyncDate": "2026-12-04",
+  "todayCount": 1,
   "difficultyCounts": {
     "easy": 9,
-    "medium": 12,
+    "medium": 13,
     "hard": 3,
     "basic": 0
   },
@@ -34,7 +34,8 @@
     "LeetCode_Fruit_Into_Baskets": true,
     "LeetCode_Subarrays_with_K_Different_Integers": true,
     "LeetCode_Sliding_Window_Maximum": true,
-    "LeetCode_Subarray_Sum_Equals_K": true
+    "LeetCode_Subarray_Sum_Equals_K": true,
+    "LeetCode_Matrix_Block_Sum": true
   },
   "activityHistory": {
     "2026-08-20": 3,
@@ -49,10 +50,10 @@
     "2026-11-17": 1,
     "2026-11-18": 1,
     "2026-11-19": 2,
-    "2026-12-03": 2
+    "2026-12-03": 2,
+    "2026-12-04": 1
   },
   "todayProblems": [
-    "Sliding Window Maximum",
-    "Subarray Sum Equals K"
+    "Matrix Block Sum"
   ]
 }

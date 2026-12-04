@@ -23,3 +23,4 @@
 | 21 | [Subarrays with K Different Integers](./LeetCode/Hard/Subarrays%20with%20K%20Different%20Integers) | [LeetCode](https://leetcode.com/problems/subarrays-with-k-different-integers/) | Hard | 19 Nov 2026 | 02:04 am |
 | 22 | [Sliding Window Maximum](./LeetCode/Hard/Sliding%20Window%20Maximum) | [LeetCode](https://leetcode.com/problems/sliding-window-maximum/) | Hard | 03 Dec 2026 | 10:55 pm |
 | 23 | [Subarray Sum Equals K](./LeetCode/Medium/Subarray%20Sum%20Equals%20K) | [LeetCode](https://leetcode.com/problems/subarray-sum-equals-k/) | Medium | 03 Dec 2026 | 11:17 pm |
+| 24 | [Matrix Block Sum](./LeetCode/Medium/Matrix%20Block%20Sum) | [LeetCode](https://leetcode.com/problems/matrix-block-sum/) | Medium | 04 Dec 2026 | 09:50 pm |
