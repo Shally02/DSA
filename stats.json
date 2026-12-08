@@ -1,12 +1,12 @@
 {
-  "totalSolved": 27,
+  "totalSolved": 28,
   "currentStreak": 1,
   "maxStreak": 6,
   "lastSyncDate": "2026-12-09",
-  "todayCount": 1,
+  "todayCount": 2,
   "difficultyCounts": {
     "easy": 9,
-    "medium": 15,
+    "medium": 16,
     "hard": 3,
     "basic": 0
   },
@@ -37,7 +37,8 @@
     "LeetCode_Subarray_Sum_Equals_K": true,
     "LeetCode_Matrix_Block_Sum": true,
     "LeetCode_Product_of_Array_Except_Self": true,
-    "LeetCode_Continuous_Subarray_Sum": true
+    "LeetCode_Continuous_Subarray_Sum": true,
+    "LeetCode_Subarray_Sums_Divisible_by_K": true
   },
   "activityHistory": {
     "2026-08-20": 3,
@@ -55,9 +56,10 @@
     "2026-12-03": 2,
     "2026-12-04": 1,
     "2026-12-05": 1,
-    "2026-12-09": 1
+    "2026-12-09": 2
   },
   "todayProblems": [
-    "Continuous Subarray Sum"
+    "Continuous Subarray Sum",
+    "Subarray Sums Divisible by K"
   ]
 }
