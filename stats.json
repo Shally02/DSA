@@ -1,12 +1,12 @@
 {
-  "totalSolved": 30,
+  "totalSolved": 31,
   "currentStreak": 2,
   "maxStreak": 6,
   "lastSyncDate": "2026-12-10",
-  "todayCount": 1,
+  "todayCount": 2,
   "difficultyCounts": {
     "easy": 10,
-    "medium": 17,
+    "medium": 18,
     "hard": 3,
     "basic": 0
   },
@@ -40,7 +40,8 @@
     "LeetCode_Continuous_Subarray_Sum": true,
     "LeetCode_Subarray_Sums_Divisible_by_K": true,
     "LeetCode_Find_Pivot_Index": true,
-    "LeetCode_Maximum_Subarray": true
+    "LeetCode_Maximum_Subarray": true,
+    "LeetCode_Maximum_Product_Subarray": true
   },
   "activityHistory": {
     "2026-08-20": 3,
@@ -59,9 +60,10 @@
     "2026-12-04": 1,
     "2026-12-05": 1,
     "2026-12-09": 3,
-    "2026-12-10": 1
+    "2026-12-10": 2
   },
   "todayProblems": [
-    "Maximum Subarray"
+    "Maximum Subarray",
+    "Maximum Product Subarray"
   ]
 }
